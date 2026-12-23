@@ -7,4 +7,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://github.io
+Sitemap: https://deli-shop.github.io/sitemap.xml
